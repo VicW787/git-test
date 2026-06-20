@@ -1,0 +1,8 @@
+/* Base styles */
+body {
+  margin: 25px;
+  padding: 160px;
+  font-family: Arial, sans-serif;
+  background-color: #ffffff;
+  color: #8b1313;
+}
