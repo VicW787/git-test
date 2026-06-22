@@ -3,10 +3,14 @@ body {
   margin: 25px;
   padding: 160px;
   font-family: Arial, sans-serif;
-  background-color: #ffffff;
+  background-color: #3447b5;
   color: #8b1313;
 }
 h1 {
   font-size: 36px;
   color: #8b1313;
+}
+h2 {
+  font-size: 28px;
+  color: #a39c43;
 }
